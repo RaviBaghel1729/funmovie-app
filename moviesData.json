@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "title": "Stree",
+    "genre": "Horror",
+    "rating": 7.6,
+    "year": 2018,
+    "duration": "128 min",
+    "poster": "stree.jpg",
+    "url": "https://www.youtube.com/embed/gzeaGcLLl_A",
+    "description": "A small town is haunted by a spirit that preys on men during a festival."
+  },
+  {
+    "id": 2,
+    "title": "Tiger 3",
+    "genre": "Action",
+    "rating": 6.8,
+    "year": 2023,
+    "duration": "155 min",
+    "poster": "tiger3.jpg",
+    "url": "https://www.youtube.com/embed/vEjTUDjjU6A",
+    "description": "Tiger and Zoya fight to protect their family while facing a dangerous enemy."
+  },
+  {
+    "id": 3,
+    "title": "Pathaan",
+    "genre": "Action",
+    "rating": 7.0,
+    "year": 2023,
+    "duration": "146 min",
+    "poster": "pathaan.jpg",
+    "url": "https://www.youtube.com/embed/vqu4z34wENw",
+    "description": "An exiled RAW agent returns to stop a deadly terrorist threat."
+  },
+  {
+    "id": 4,
+    "title": "War",
+    "genre": "Action",
+    "rating": 6.5,
+    "year": 2019,
+    "duration": "154 min",
+    "poster": "war.jpg",
+    "url": "https://www.youtube.com/embed/tQ0mzXRk-oM",
+    "description": "An elite soldier hunts down his former mentor who has gone rogue."
+  },
+  {
+    "id": 5,
+    "title": "Dhurandhar",
+    "genre": "Action",
+    "rating": 7.2,
+    "year": 2025,
+    "duration": "150 min",
+    "poster": "dhurandhar.jpg",
+    "url": "https://www.youtube.com/embed/BKOVzHcjEIo",
+    "description": "A high-octane action thriller revolving around espionage and patriotism."
+  },
+  {
+    "id": 6,
+    "title": "Superman: Man of Steel",
+    "genre": "Sci-Fi",
+    "rating": 7.1,
+    "year": 2013,
+    "duration": "143 min",
+    "poster": "superman_manOfSteel.jpg",
+    "url": "https://www.youtube.com/embed/OZfKfs0vIBw",
+    "description": "Clark Kent discovers his alien origins and becomes Superman."
+  },
+  {
+    "id": 7,
+    "title": "Iron Man",
+    "genre": "Superhero",
+    "rating": 7.9,
+    "year": 2008,
+    "duration": "126 min",
+    "poster": "ironman1.jpg",
+    "url": "https://www.youtube.com/embed/8ugaeA-nMTc",
+    "description": "A billionaire builds a powerful suit to fight injustice."
+  },
+  {
+    "id": 8,
+    "title": "Iron Man 2",
+    "genre": "Superhero",
+    "rating": 7.0,
+    "year": 2010,
+    "duration": "124 min",
+    "poster": "ironman2.jpg",
+    "url": "https://www.youtube.com/embed/BoohRoVA9WQ",
+    "description": "Tony Stark faces new enemies and government pressure."
+  },
+  {
+    "id": 9,
+    "title": "Iron Man 3",
+    "genre": "Superhero",
+    "rating": 7.1,
+    "year": 2013,
+    "duration": "130 min",
+    "poster": "ironman3.jpg",
+    "url": "https://www.youtube.com/embed/f_h95mEd4TI",
+    "description": "Tony battles the mysterious Mandarin while facing his own fears."
+  },
+  {
+    "id": 10,
+    "title": "Captain America: The First Avenger",
+    "genre": "Superhero",
+    "rating": 6.9,
+    "year": 2011,
+    "duration": "124 min",
+    "poster": "captainamerica1.jpg",
+    "url": "https://www.youtube.com/embed/qi5UTD7kEr0",
+    "description": "Steve Rogers becomes a super soldier during World War II."
+  },
+  {
+    "id": 11,
+    "title": "Captain America: The Winter Soldier",
+    "genre": "Superhero",
+    "rating": 7.7,
+    "year": 2014,
+    "duration": "136 min",
+    "poster": "captainamerica2.jpg",
+    "url": "https://www.youtube.com/embed/7SlILk2WMTI",
+    "description": "Captain America uncovers a conspiracy within S.H.I.E.L.D."
+  },
+  {
+    "id": 12,
+    "title": "Captain America: Civil War",
+    "genre": "Superhero",
+    "rating": 7.8,
+    "year": 2016,
+    "duration": "147 min",
+    "poster": "captainamerica3.jpg",
+    "url": "https://www.youtube.com/embed/dKrVegVI0Us",
+    "description": "The Avengers split after a disagreement over accountability."
+  },
+  {
+    "id": 13,
+    "title": "Avengers: Endgame",
+    "genre": "Superhero",
+    "rating": 8.4,
+    "year": 2019,
+    "duration": "181 min",
+    "poster": "endgame.jpg",
+    "url": "https://www.youtube.com/embed/TcMBFSGVi1c",
+    "description": "The Avengers assemble one final time to undo Thanos’ actions."
+  },
+  {
+    "id": 14,
+    "title": "Leo",
+    "genre": "Action",
+    "rating": 7.4,
+    "year": 2023,
+    "duration": "164 min",
+    "poster": "leo.jpg",
+    "url": "https://www.youtube.com/embed/ozRCVFgsrbY",
+    "description": "A café owner is forced to confront his violent past."
+  },
+  {
+    "id": 15,
+    "title": "Vikram",
+    "genre": "Action",
+    "rating": 8.3,
+    "year": 2022,
+    "duration": "174 min",
+    "poster": "vikram.jpg",
+    "url": "https://www.youtube.com/embed/L4LWIXngIG0",
+    "description": "A special agent takes on a powerful drug syndicate."
+  },
+  {
+    "id": 16,
+    "title": "Kaithi",
+    "genre": "Action",
+    "rating": 8.5,
+    "year": 2019,
+    "duration": "145 min",
+    "poster": "kaithi.jpg",
+    "url": "https://www.youtube.com/embed/g79CvhHaj5I",
+    "description": "A prisoner fights gangs to save injured police officers."
+  },
+  {
+    "id": 17,
+    "title": "DJ",
+    "genre": "Action",
+    "rating": 6.2,
+    "year": 2017,
+    "duration": "155 min",
+    "poster": "dj.jpg",
+    "url": "https://www.youtube.com/embed/fy-kooz9se4",
+    "description": "A vigilante disguises himself to take down corruption."
+  },
+  {
+    "id": 18,
+    "title": "Theri",
+    "genre": "Action",
+    "rating": 7.2,
+    "year": 2016,
+    "duration": "157 min",
+    "poster": "theri.jpg",
+    "url": "https://www.youtube.com/embed/ZK4uGLpkAKk",
+    "description": "A peaceful man with a hidden violent past protects his daughter."
+  },
+  {
+    "id": 19,
+    "title": "KGF: Chapter 1",
+    "genre": "Action",
+    "rating": 8.2,
+    "year": 2018,
+    "duration": "156 min",
+    "poster": "kgf.jpg",
+    "url": "https://www.youtube.com/embed/-KfsY-qwBS0",
+    "description": "A young man rises through the ranks of the underworld."
+  },
+  {
+    "id": 20,
+    "title": "Salaar",
+    "genre": "Action",
+    "rating": 7.8,
+    "year": 2023,
+    "duration": "175 min",
+    "poster": "salaar.jpg",
+    "url": "https://www.youtube.com/embed/HihakYi5M2I",
+    "description": "A violent man becomes the protector of a powerful kingdom."
+  }
+]
